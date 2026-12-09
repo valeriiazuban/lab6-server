@@ -1,0 +1,14 @@
+{
+  "name": "lab6-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Лабораторна робота №6: Node.js + Restify",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "restify": "^12.1.0"
+  }
+}
